@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>5</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>130</x>
+      <y>235</y>
+      <w>170</w>
+      <h>160</h>
+    </coordinates>
+    <panel_attributes>Custumer
+-
++ Name : string 
++ LastName : string
++ PhoneNumber : int 
++ Email : string 
++ CustomerID : int
+
+
+
++ &lt;&lt;Constructor&gt;&gt; Reperation
+Name = name;
+LastName = lastName;
+Number = number;
+Email = email;
+CustomerID = customerID;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>370</x>
+      <y>250</y>
+      <w>185</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>Reperation
+--
++ ReperationID : 
++ MistaskeInfo : 
++ RepairCaseRepository
++ Status : 
+- startDate : DateTime 
++ StartDate : DateTime
+- endDate : DateTime
++ EndDate : DateTime
++ RepairCase 
+- RepairCase : RepairCase [*]
+- aseNumAuto : int
+- repairNumber : int
++ RepairNumber : int
+- defectDesc : string
++ DefectDesc : string
+- StatusEnum : status
++ StatusEnum : status
+
+
+
++ &lt;&lt;Constructor&gt;&gt; Reperation
++ Add(RepairCase aRepairCase)
++ RepairNumber : 
++ RepairCase[] 
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>125</x>
+      <y>290</y>
+      <w>185</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes/>
+    <additional_attributes>10.0;20.0;350.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>200</x>
+      <y>160</y>
+      <w>65</w>
+      <h>105</h>
+    </coordinates>
+    <panel_attributes/>
+    <additional_attributes>10.0;190.0;110.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>130</y>
+      <w>295</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>Interface
+ICustomerRepository
+--
++ CreateUser(string name, string lastName, int number, string email, int CustomerNumber)
++ Customer : Customer [*]
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>395</x>
+      <y>65</y>
+      <w>170</w>
+      <h>160</h>
+    </coordinates>
+    <panel_attributes>CustomerFileRepository()
+
+-
+
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
